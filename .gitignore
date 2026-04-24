@@ -1,0 +1,20 @@
+# Next.js
+.next/
+out/
+build/
+
+# Dependencies
+node_modules/
+
+# Database (local data — não versionar)
+*.db
+*.db-shm
+*.db-wal
+
+# Env (contém chaves secretas)
+.env.local
+.env*.local
+
+# OS
+.DS_Store
+Thumbs.db
